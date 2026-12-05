@@ -1,0 +1,14 @@
+# 依赖
+node_modules/
+
+# 构建产物
+lib/
+dist/
+demo/.vuepress/dist/
+demo/.vuepress/.temp/
+demo/.vuepress/cache/
+
+# 日志与系统文件
+*.log
+.DS_Store
+Thumbs.db

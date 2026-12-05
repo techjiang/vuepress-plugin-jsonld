@@ -1,0 +1,64 @@
+{
+  "name": "vuepress-plugin-jsonld",
+  "version": "1.1.0",
+  "description": "VuePress 2 插件：构建时向每个页面的 head 注入符合 schema.org 规范的 JSON-LD 结构化数据（TechArticle / WebSite / Organization / BreadcrumbList / FAQPage），SSR 首屏静态输出",
+  "type": "module",
+  "keywords": [
+    "vuepress",
+    "vuepress2",
+    "vuepress-plugin",
+    "json-ld",
+    "jsonld",
+    "seo",
+    "schema.org",
+    "structured-data"
+  ],
+  "license": "Apache-2.0",
+  "author": "科技酱 TechSauce <official@tech.asoe.cn> (https://github.com/techjiang)",
+  "homepage": "https://docs.asoe.cn",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/techjiang/vuepress-plugin-jsonld.git"
+  },
+  "bugs": {
+    "url": "https://github.com/techjiang/vuepress-plugin-jsonld/issues"
+  },
+  "main": "./lib/index.js",
+  "module": "./lib/index.js",
+  "types": "./lib/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "import": "./lib/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "node tests/run.mjs",
+    "demo:dev": "vuepress dev demo",
+    "demo:build": "vuepress build demo"
+  },
+  "peerDependencies": {
+    "vuepress": ">=2.0.0-rc.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.1",
+    "@vuepress/bundler-vite": "^2.0.0-rc.33",
+    "@vuepress/theme-default": "^2.0.0-rc.142",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "vite": "^5.4.21",
+    "vuepress": "^2.0.0-rc.33"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
