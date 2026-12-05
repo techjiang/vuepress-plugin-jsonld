@@ -29,15 +29,17 @@ VuePress 2 插件：**构建时**向每个页面的 head 注入符合 [schema.or
 ## 安装
 
 ```bash
-npm install vuepress-plugin-jsonld
+npm install @techjiang/vuepress-plugin-jsonld
 ```
+
+> 说明：无作用域的 `vuepress-plugin-jsonld` 包名已被第三方占用，故 npm 包使用 `@techjiang` 作用域发布。
 
 ## 使用示例（.vuepress/config.ts）
 
 ```ts
 import { defineUserConfig } from 'vuepress'
 import { defaultTheme } from '@vuepress/theme-default'
-import { jsonldPlugin } from 'vuepress-plugin-jsonld'
+import { jsonldPlugin } from '@techjiang/vuepress-plugin-jsonld'
 
 export default defineUserConfig({
   base: '/blog/',

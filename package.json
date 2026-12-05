@@ -1,5 +1,5 @@
 {
-  "name": "vuepress-plugin-jsonld",
+  "name": "@techjiang/vuepress-plugin-jsonld",
   "version": "1.1.0",
   "description": "VuePress 2 插件：构建时向每个页面的 head 注入符合 schema.org 规范的 JSON-LD 结构化数据（TechArticle / WebSite / Organization / BreadcrumbList / FAQPage），SSR 首屏静态输出",
   "type": "module",
@@ -39,10 +39,14 @@
     "LICENSE",
     "CHANGELOG.md"
   ],
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "build": "tsup",
     "dev": "tsup --watch",
     "test": "node tests/run.mjs",
+    "prepublishOnly": "npm run build && npm test",
     "demo:dev": "vuepress dev demo",
     "demo:build": "vuepress build demo"
   },
