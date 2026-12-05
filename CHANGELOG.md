@@ -2,6 +2,13 @@
 
 本插件遵循 [语义化版本 2.0.0](https://semver.org/lang/zh-CN/)。
 
+## 1.1.1 (2026-12-05)
+
+- npm 包改用作用域名 `@techjiang/vuepress-plugin-jsonld` 发布（无作用域名已被第三方占用）
+- 构建产物新增 CJS 格式（`lib/index.cjs`），`exports` 增加 `require` 条件，兼容 CJS `require()` 消费方式
+- 新增 GitHub Actions CI（Node 18/20/22：build + test）与 `prepublishOnly` 发布前检查
+- 首次发布到 npm
+
 ## 1.1.0 (2026-12-05)
 
 - 支持 `author` 数组输入（多作者），统一解析为 schema.org Person / Organization 节点

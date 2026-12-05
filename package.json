@@ -1,6 +1,6 @@
 {
   "name": "@techjiang/vuepress-plugin-jsonld",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "VuePress 2 插件：构建时向每个页面的 head 注入符合 schema.org 规范的 JSON-LD 结构化数据（TechArticle / WebSite / Organization / BreadcrumbList / FAQPage），SSR 首屏静态输出",
   "type": "module",
   "keywords": [
@@ -23,13 +23,14 @@
   "bugs": {
     "url": "https://github.com/techjiang/vuepress-plugin-jsonld/issues"
   },
-  "main": "./lib/index.js",
+  "main": "./lib/index.cjs",
   "module": "./lib/index.js",
   "types": "./lib/index.d.ts",
   "exports": {
     ".": {
       "types": "./lib/index.d.ts",
-      "import": "./lib/index.js"
+      "import": "./lib/index.js",
+      "require": "./lib/index.cjs"
     },
     "./package.json": "./package.json"
   },
@@ -64,5 +65,8 @@
   },
   "engines": {
     "node": ">=18"
+  },
+  "dependencies": {
+    "@techjiang/vuepress-plugin-jsonld": "^1.1.0"
   }
 }
